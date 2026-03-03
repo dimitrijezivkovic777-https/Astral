@@ -1,0 +1,16 @@
+C:\Users\Dimitrije\source\repos\Astral\Astral\bin\Debug\net10.0-windows\Astral.exe
+C:\Users\Dimitrije\source\repos\Astral\Astral\bin\Debug\net10.0-windows\Astral.deps.json
+C:\Users\Dimitrije\source\repos\Astral\Astral\bin\Debug\net10.0-windows\Astral.runtimeconfig.json
+C:\Users\Dimitrije\source\repos\Astral\Astral\bin\Debug\net10.0-windows\Astral.dll
+C:\Users\Dimitrije\source\repos\Astral\Astral\bin\Debug\net10.0-windows\Astral.pdb
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.Form1.resources
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.csproj.GenerateResource.cache
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.AssemblyInfoInputs.cache
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.AssemblyInfo.cs
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.csproj.CoreCompileInputs.cache
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.dll
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\refint\Astral.dll
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.pdb
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\Astral.genruntimeconfig.cache
+C:\Users\Dimitrije\source\repos\Astral\Astral\obj\Debug\net10.0-windows\ref\Astral.dll
